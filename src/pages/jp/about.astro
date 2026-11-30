@@ -44,56 +44,56 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 		<Header/>
 		<section id="content">
 			<p id="pageTitle">プロフィール</p>
-			<p class="wip colorShift">翻訳中</p>
-            <p id="intro">Hello this page is for a more personal introduction, maybe what you are looking for is <a href={projectsUrl} class="bold">/projects</a> & <a href={resumeUrl} class="bold">/resume</a>.</p>
+			<p class="wip colorShift">警告：機械翻訳</p>
+            <p id="intro">こんにちは。このページは、もう少し個人的な自己紹介を掲載するものです。もしかすると、あなたが探しているのは<a href={projectsUrl} class="bold">/projects</a> & <a href={resumeUrl} class="bold">/resume</a>.</p>
             <div id="blocks">
 				<div id="imgMe" class="imgBlock">
 					<img src="/me.jpg" alt="picture">
 				</div>
 				<div id="blockIntro" class="block">
-					<p>&gt; Hello</p>
-					<p>&gt; My name you already know</p>
-					<p>&gt; But here you can find out more about me</p>
-					<p>&gt; Ideas</p>
-					<p>&gt; Projects</p>
-					<p>&gt; Hobbies</p>
+					<p>&gt; こんにちは</p>
+					<p>&gt; 私の名前はすでにご存じかと思いますが</p>
+					<p>&gt; ここでは、私についてもっと詳しく知ることができます</p>
+					<p>&gt; アイデア</p>
+					<p>&gt; プロジェクト</p>
+					<p>&gt; 趣味</p>
 					<p>&gt; ...</p>
 				</div>
 				<div id="imgClouds" class="imgBlock">
 					<img src="/clouds.jpg" alt="picture">
 				</div>
 				<div id="blockFuture" class="block">
-					<p class="colorShift">This website is turning into a blog, check back soon... (20/12/2026)</p>
-					<p>It will mostly be tutorials and notes about small projects I'm working on, so probably tech related!</p>
-					<p>You can look forward to classics such as:</p>
+					<p class="colorShift">このウェブサイトはブログへと変わりつつあります。また近いうちにご覧ください… (20/12/2026)</p>
+					<p>主に、私が取り組んでいる小さなプロジェクトに関するチュートリアルやメモを掲載する予定なので、おそらく技術関連の内容になると思います！</p>
+					<p>以下のような名作をお楽しみいただけます(英語で提供されます)：</p>
 					<ul>
 						<li>DIY Christmas card with sound</li>
 						<li>How to make a keyboard v2.0 (don't ask me where v1.0 is)</li>
 						<li>NixOS notes for future me</li>
 					</ul>
-					<p>Anyway, checkout my <a class="link" href="https://monkeytype.com/profile/Sue0101" target="_blank">monkeytype profile</a>.</p>
+					<p>とにかく、私の <a class="link" href="https://monkeytype.com/profile/Sue0101" target="_blank">monkeytypeのプロフィール</a>.</p>
 				</div>
 				<div id="imgFishing" class="imgBlock">
 					<img src="/key.webp" alt="picture">
 				</div>
 				<div id="blockJp" class="block">
 					<div id="blockJpLeft">
-						<p>I’m currently learning Japanese</p>
+						<p>今、日本語を勉強中です :)</p>
 						<p>&gt; Anki</p>
 						<p>&gt; Duolingo</p>
-						<p>&gt; Consuming Japanese media</p>
-						<p>That’s all you really need</p>
+						<p>&gt; 日本のメディアを消費する</p>
+						<p>本当に必要なのはそれだけなんです</p>
 					</div>
 					<div class="blockJpRight">
 						<img src="/duo.png" alt="duolingo">
-						<p>Fetching streak o_o</p>
+						<p>読み込み中... o_o</p>
 					</div>
 				</div>
 				<div id="blockGame" class="block">
-					<p>&gt; CSS must be fun once you know most of the techniques but until then we suffer</p>
-					<p>I’m currently making a typing game :O</p>
-					<p>While that game isn't out you can try out a game I made with some friends back in university</p>
-					<p>&gt; <a class="link" href="https://suetam0101.itch.io" target="_blank">LINK </a><span style="font-size: smaller;">(I don’t promise it fully works tho...)</span></p>
+					<p>&gt; CSSのテクニックのほとんどを身につければきっと楽しいはずですが、それまでは苦労するものです</p>
+					<p>今、タイピングゲームを作っているところです :O</p>
+					<p>そのゲームはまだリリースされていませんが、私が大学時代に友人たちと作ったゲームを試してみてください</p>
+					<p>&gt; <a class="link" href="https://suetam0101.itch.io" target="_blank">LINK </a></p>
 				</div>
 				<div id="imgKeyboard" class="imgBlock">
 					<img src="/fishing.jpg" alt="">
@@ -152,17 +152,17 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 					</div>
 				</div>
 				<div id="block1" class="block">
-					<p>That's about it</p>
+					<p>だいたいそんなところです</p>
 					<br>
-					<p>It was fun building this website</p>
-					<p>I think it turned out pretty true to the original concept (simple, clean, yet personal)</p>
-					<p>Don't underestimate the power of mockups</p>
-					<p>With that beeing said, It will probably change over time</p>
-					<p>Just like a bedroom changes throughout the years</p>
+					<p>このウェブサイトを作るのは楽しかった</p>
+					<p>オリジナルのコンセプト（シンプルで洗練されていて、しかも個性的）にかなり忠実に仕上がったと思います。</p>
+					<p>モックアップの威力を過小評価してはいけない</p>
+					<p>とはいえ、おそらく時間の経過とともに変わっていくでしょう</p>
+					<p>寝室が年月とともに変化していくのと同じように</p>
 					<br>
 					<br>
 					<div style="text-align: center;">
-						<p>If you have any suggestions you can email me at</p>
+						<p>ご提案などございましたら、以下のメールアドレスまでご連絡ください</p>
 						<p><a class="link" href="mailto:mateuscerejo@proton.me">mateuscerejo@proton.me</a></p>
 					</div>
 				</div>
@@ -172,48 +172,49 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 					<img src="/me.jpg" alt="picture">
 				</div>
 				<div id="blockIntro" class="block">
-					<p>&gt; Hello</p>
-					<p>&gt; My name you already know</p>
-					<p>&gt; But here you can find out more about me</p>
-					<p>&gt; Ideas</p>
-					<p>&gt; Projects</p>
-					<p>&gt; Hobbies</p>
+					<p>&gt; こんにちは</p>
+					<p>&gt; 私の名前はすでにご存じかと思いますが</p>
+					<p>&gt; ここでは、私についてもっと詳しく知ることができます</p>
+					<p>&gt; アイデア</p>
+					<p>&gt; プロジェクト</p>
+					<p>&gt; 趣味</p>
+					<p>&gt; ...</p>
 				</div>
 				<div id="imgClouds" class="imgBlock">
 					<img src="/clouds.jpg" alt="picture">
 				</div>
 				<div id="blockFuture" class="block">
-					<p class="colorShift">This website is turning into a blog, check back soon... (20/12/2026)</p>
-					<p>It will mostly be tutorials and notes about small projects I'm working on, so probably tech related!</p>
-					<p>You can look forward to classics such as:</p>
+					<p class="colorShift">このウェブサイトはブログへと変わりつつあります。また近いうちにご覧ください… (20/12/2026)</p>
+					<p>主に、私が取り組んでいる小さなプロジェクトに関するチュートリアルやメモを掲載する予定なので、おそらく技術関連の内容になると思います！</p>
+					<p>以下のような名作をお楽しみいただけます(英語で提供されます)：</p>
 					<ul>
 						<li>DIY Christmas card with sound</li>
 						<li>How to make a keyboard v2.0 (don't ask me where v1.0 is)</li>
 						<li>NixOS notes for future me</li>
 					</ul>
-					<p>Anyway, checkout my <a class="link" href="https://monkeytype.com/profile/Sue0101" target="_blank">monkeytype profile</a>.</p>
+					<p>とにかく、私の <a class="link" href="https://monkeytype.com/profile/Sue0101" target="_blank">monkeytypeのプロフィール</a>.</p>
 				</div>
 				<div id="imgFishing" class="imgBlock">
 					<img src="/key.webp" alt="picture">
 				</div>
 				<div id="blockJp" class="block">
 					<div id="blockJpLeft">
-						<p>I’m currently learning Japanese</p>
+						<p>今、日本語を勉強中です :)</p>
 						<p>&gt; Anki</p>
 						<p>&gt; Duolingo</p>
-						<p>&gt; Consuming Japanese media</p>
-						<p>That’s all you really need</p>
+						<p>&gt; 日本のメディアを消費する</p>
+						<p>本当に必要なのはそれだけなんです</p>
 					</div>
 					<div class="blockJpRight">
 						<img src="/duo.png" alt="duolingo">
-						<p>Fetching streak o_o</p>
+						<p>読み込み中... o_o</p>
 					</div>
 				</div>
 				<div id="blockGame" class="block">
-					<p>&gt; CSS must be fun once you know most of the techniques but until then we suffer</p>
-					<p>I’m currently making a typing game :O</p>
-					<p>While that game isn't out you can try out a game I made with some friends back in university</p>
-					<p>&gt; <a class="link" href="https://suetam0101.itch.io" target="_blank">LINK </a><span style="font-size: smaller;">(I don’t promise it fully works tho...)</span></p>
+					<p>&gt; CSSのテクニックのほとんどを身につければきっと楽しいはずですが、それまでは苦労するものです</p>
+					<p>今、タイピングゲームを作っているところです :O</p>
+					<p>そのゲームはまだリリースされていませんが、私が大学時代に友人たちと作ったゲームを試してみてください</p>
+					<p>&gt; <a class="link" href="https://suetam0101.itch.io" target="_blank">LINK </a></p>
 				</div>
 				<div id="imgKeyboard" class="imgBlock">
 					<img src="/fishing.jpg" alt="">
@@ -272,17 +273,17 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 					</div>
 				</div>
 				<div id="block1" class="block">
-					<p>That's about it</p>
+					<p>だいたいそんなところです</p>
 					<br>
-					<p>It was fun building this website</p>
-					<p>I think it turned out pretty true to the original concept (simple, clean, yet personal)</p>
-					<p>Don't underestimate the power of mockups</p>
-					<p>With that beeing said, It will probably change over time</p>
-					<p>Just like a bedroom changes throughout the years</p>
+					<p>このウェブサイトを作るのは楽しかった</p>
+					<p>オリジナルのコンセプト（シンプルで洗練されていて、しかも個性的）にかなり忠実に仕上がったと思います。</p>
+					<p>モックアップの威力を過小評価してはいけない</p>
+					<p>とはいえ、おそらく時間の経過とともに変わっていくでしょう</p>
+					<p>寝室が年月とともに変化していくのと同じように</p>
 					<br>
 					<br>
 					<div style="text-align: center;">
-						<p>If you have any suggestions you can email me at</p>
+						<p>ご提案などございましたら、以下のメールアドレスまでご連絡ください</p>
 						<p><a class="link" href="mailto:mateuscerejo@proton.me">mateuscerejo@proton.me</a></p>
 					</div>
 				</div>
