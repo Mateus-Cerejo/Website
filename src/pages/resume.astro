@@ -234,12 +234,6 @@ const resume = {
                             <p class="cvLanguage" title={lang.otherNames}><span>{lang.name}</span> - {lang.level}</p>
                         )}
                     </div>
-                    <!-- <div id="cvCategoryProjects">
-                        <p class="cvCategoryTitle">Projects</p>
-                        {resume.projects.map((proj)=>
-                            <p class="cvProject" title={proj.tooltip}><span>{proj.title}</span> - {proj.type}</p>
-                        )}
-                    </div> -->
                 </div>
             </div>
             <div id="listResume">
@@ -259,7 +253,7 @@ const resume = {
                     {resume.workExperience.jobs.map((job)=>
                         <div class="job">
                             <p class="jobTitle">{job.title}</p>
-                            <p class="jobEntity" title="Request the pdf version to see where I've worked">{job.entity}<img style="color: white;" class="infoImg" src="/info.svg" alt="Job entity"/></p>
+                            <p class="jobEntity" title="Request the pdf version to see where I've worked">{job.entity}<img class="infoImg" src="/info.svg" alt="Job entity"/></p>
                             <p class="jobDate">{job.date}</p>
                             <p></p>
                             <ul>
@@ -290,12 +284,6 @@ const resume = {
                         </div>
                     )}
                 </div>
-                <!-- <div id="cvCategoryProjects">
-                    <p class="cvCategoryTitle">Projects</p>
-                    {resume.projects.map((proj)=>
-                        <p class="cvProject" title={proj.tooltip}><span>{proj.title}</span> - {proj.type}</p>
-                    )}
-                </div> -->
                 <div id="cvCategoryLanguages">
                     <p class="cvCategoryTitle">Languages</p>
                     {resume.languages.map((lang)=>
