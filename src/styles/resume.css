@@ -16,21 +16,21 @@
     text-align: center;
 }
 
-#requestPDFSection{
+#requestPDFSection {
     margin-bottom: 60px;
     font-size: 18px;
 
     display: flex;
 }
 
-    #requestPDFSection > p{
-        margin: 0;
-    }
+#requestPDFSection > p {
+    margin: 0;
+}
 
-    #requestPDFSection > a{
-        display: flex;
-        font-weight: normal;
-    }
+#requestPDFSection > a {
+    display: flex;
+    font-weight: normal;
+}
 
 #requestPDFBtn {
     width: 18px;
@@ -99,7 +99,7 @@
     margin-left: var(--resumeIndent);
 }
 
-.skills > span{
+.skills > span {
     font-size: 20px;
     font-weight: bold;
 }
@@ -154,10 +154,10 @@
     margin-bottom: 0;
 }
 
-    .jobTitle > span {
-        font-size: 20px;
-        font-weight: normal;
-    }
+.jobTitle > span {
+    font-size: 20px;
+    font-weight: normal;
+}
 
 .jobDate {
     margin-top: 8px;
