@@ -106,7 +106,7 @@
     align-items: center;
 }
 
-.blockJpRight{
+#blockJpRight{
     text-align: center;
     width: 50%;
 }
@@ -222,7 +222,7 @@
     object-fit: cover;
 }
 
-#block1 {
+#blockOutro {
     border-radius: 4px;
     grid-column: 5 / 10;
     grid-row: 5 / 7;
@@ -238,6 +238,10 @@
 
 .wip {
     font-size: x-large;
+    text-align: center;
+}
+
+#suggestionsEmail {
     text-align: center;
 }
 
@@ -290,7 +294,7 @@
         grid-row: 7;
     }
 
-    #block1 {
+    #blockOutro {
         grid-column: 1 / 10;
         grid-row: 8;
     }

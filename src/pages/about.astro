@@ -19,21 +19,19 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 		<meta name="generator" content={Astro.generator} />
 		
 		<script src="/src/dev/debug.ts"/>
+		
 		<script>
 			fetch("https://website-kv-worker.mateuslcerejo.workers.dev", {
 				signal: AbortSignal.timeout(5000)
 			})
 			.then((r) => r.json())
 			.then((data) => {
-				const elems = document.getElementsByClassName("blockJpRight");
+				const streakDiv = document.getElementById("blockJpRight");
 				
-				for (let index = 0; index < elems.length; index++) {
-					const element = elems[index];
-					element.getElementsByTagName("p")[0].textContent = data + ' Days :)';
-				}
+				streakDiv!.getElementsByTagName("p")[0].textContent = data + ' Days :)';
 			})
 			.catch((e) =>{
-				document.getElementsByClassName("blockJpRight")[0].getElementsByTagName("p")[0].textContent = 'Couldn\'t fetch streak :(';
+				document.getElementById("blockJpRight")!.getElementsByTagName("p")[0].textContent = 'Couldn\'t fetch streak :(';
 			})
 		</script>
 
@@ -83,7 +81,7 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 						<p>That’s all you really need</p>
 						<p>Check this out - <a class="link" href="https://ajatt.top/blog/whats-ajatt.html" target="_blank">AJATT</a></p>
 					</div>
-					<div class="blockJpRight">
+					<div id="blockJpRight">
 						<img src="/duo.png" alt="duolingo">
 						<p>Fetching streak o_o</p>
 					</div>
@@ -150,7 +148,7 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 						</div>
 					</div>
 				</div>
-				<div id="block1" class="block">
+				<div id="blockOutro" class="block">
 					<p>That's about it</p>
 					<br>
 					<p>It was fun building this website</p>
@@ -160,7 +158,7 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 					<p>Just like a bedroom changes throughout the years</p>
 					<br>
 					<br>
-					<div style="text-align: center;">
+					<div id="suggestionsEmail">
 						<p>If you have any suggestions you can email me at</p>
 						<p><a class="link" href="mailto:mateuscerejo@proton.me">mateuscerejo@proton.me</a></p>
 					</div>

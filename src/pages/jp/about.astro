@@ -26,15 +26,12 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 			})
 			.then((r) => r.json())
 			.then((data) => {
-				const elems = document.getElementsByClassName("blockJpRight");
+				const streakDiv = document.getElementById("blockJpRight");
 				
-				for (let index = 0; index < elems.length; index++) {
-					const element = elems[index];
-					element.getElementsByTagName("p")[0].textContent = data + ' Days :)';
-				}
+				streakDiv!.getElementsByTagName("p")[0].textContent = data + ' Days :)';
 			})
 			.catch((e) =>{
-				document.getElementsByClassName("blockJpRight")[0].getElementsByTagName("p")[0].textContent = 'Couldn\'t fetch streak :(';
+				document.getElementById("blockJpRight")!.getElementsByTagName("p")[0].textContent = 'Couldn\'t fetch streak :(';
 			})
 		</script>
 
@@ -85,7 +82,7 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 						<p>本当に必要なのはそれだけなんです</p>
 						<p>さらに詳しく - <a class="link" href="https://ajatt.top/blog/whats-ajatt.html" target="_blank">AJATT</a></p>
 					</div>
-					<div class="blockJpRight">
+					<div id="blockJpRight">
 						<img src="/duo.png" alt="duolingo">
 						<p>読み込み中... o_o</p>
 					</div>
@@ -152,7 +149,7 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 						</div>
 					</div>
 				</div>
-				<div id="block1" class="block">
+				<div id="blockOutro" class="block">
 					<p>だいたいそんなところです</p>
 					<br>
 					<p>このウェブサイトを作るのは楽しかった</p>
@@ -162,7 +159,7 @@ const projectsUrl = getRelativeLocaleUrl(Astro.currentLocale!, '/projects');
 					<p>寝室が年月とともに変化していくのと同じように</p>
 					<br>
 					<br>
-					<div style="text-align: center;">
+					<div id="suggestionsEmail">
 						<p>ご提案などございましたら、以下のメールアドレスまでご連絡ください</p>
 						<p><a class="link" href="mailto:mateuscerejo@proton.me">mateuscerejo@proton.me</a></p>
 					</div>
