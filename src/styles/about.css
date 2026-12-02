@@ -243,17 +243,7 @@
 
 @media only screen and (max-width: 1280px) {
     #blocks {
-        display: none;
-    }
-
-    #blocksMobile {
-        display: grid;
-        margin-bottom: 100px;
-        grid-template-columns: repeat(9, 1fr);
-        gap: 10px;
         padding: 10px;
-        font-family: Victor_Mono;
-        font-size: 14px;
     }
 
     #imgMe {
